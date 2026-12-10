@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Extraction Run, Start to Finish: Visibility, Loot and the Way Out in ARC Raiders | MilkyWayCheats</title>
+<meta name="description" content="Follow an illustrative ARC Raiders run from drop to extraction — how player ESP, loot ESP, radar, aiming and prediction shape each decision, and when to leave with what you have.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://milkyway-cheats.com/pages/arc-raiders-cheats/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="One Extraction Run, Start to Finish: Visibility, Loot and the Way Out in ARC Raiders">
+<meta property="og:description" content="An illustrative run diary for ARC Raiders on PC — visibility, loot, radar, aiming and the extraction call, step by step.">
+<meta property="og:url" content="https://milkyway-cheats.com/pages/arc-raiders-cheats/">
+<meta property="og:site_name" content="MilkyWayCheats">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fdf6ec;color:#2b2620;font-family:Georgia,"Times New Roman",serif;line-height:1.8;font-size:18px}
+a{color:#0e7c6b}
+.masthead{border-bottom:3px double #0e7c6b;background:#fffaf0}
+.masthead-inner{max-width:780px;margin:0 auto;padding:22px 22px 16px;text-align:center}
+.brand{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#e85d4a}
+.brand b{color:#0e7c6b}
+.masthead h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#8a7f70;margin-top:10px;font-weight:600}
+.topics{max-width:780px;margin:0 auto;padding:12px 22px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;border-bottom:1px solid #eadfc8}
+.topics span{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#0e7c6b;background:#e6f4f1;border:1px solid #bfe3dc;padding:5px 11px;border-radius:999px}
+article{max-width:780px;margin:0 auto;padding:38px 22px 20px}
+.kicker{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#e85d4a;font-weight:800}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.12;letter-spacing:-.01em;color:#1d1712;margin:14px 0 16px}
+.byline{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;color:#8a7f70;border-top:1px solid #eadfc8;border-bottom:1px solid #eadfc8;padding:12px 0;margin-bottom:26px;display:flex;gap:10px;flex-wrap:wrap}
+.byline b{color:#0e7c6b}
+.lede{font-size:21px;line-height:1.65;color:#4a4238}
+.lede::first-letter{font-size:58px;line-height:.85;float:left;padding:6px 10px 0 0;color:#e85d4a;font-weight:700}
+p{margin-bottom:16px}
+h2{font-size:28px;line-height:1.25;color:#1d1712;margin:42px 0 12px;padding-top:8px}
+h2 .num{color:#e85d4a}
+h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;color:#0e7c6b;margin:20px 0 8px;letter-spacing:.02em}
+.minute{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;display:inline-block;background:#0e7c6b;color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.diary{background:#fffaf0;border:1px solid #eadfc8;border-left:5px solid #e85d4a;border-radius:0 14px 14px 0;padding:20px 22px;margin:18px 0}
+.diary p:last-child{margin-bottom:0}
+.pullquote{font-size:24px;line-height:1.45;color:#0e7c6b;border-top:2px solid #0e7c6b;border-bottom:2px solid #0e7c6b;padding:20px 0;margin:26px 0;font-style:italic;text-align:center}
+ul{margin:0 0 16px 22px}
+li{margin-bottom:7px}
+.checklist{background:#eef7f4;border:1px solid #bfe3dc;border-radius:14px;padding:20px 22px;margin:20px 0}
+.checklist h3{margin-top:0}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:30px 0 10px}
+.tags span{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;background:#fff;border:1px solid #eadfc8;color:#6b5f52;padding:6px 12px;border-radius:999px}
+.related{max-width:780px;margin:0 auto;padding:10px 22px 30px}
+.related h2{font-size:22px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rel-card{background:#fff;border:1px solid #eadfc8;border-radius:14px;padding:18px;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.rel-card .cat{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#e85d4a;font-weight:800}
+.rel-card h3{font-family:Georgia,serif;font-size:17px;line-height:1.35;color:#1d1712;margin:8px 0}
+.rel-card p{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;color:#8a7f70;line-height:1.55;margin:0}
+.faq-item{border-top:1px solid #eadfc8;padding:16px 0}
+.faq-item:first-of-type{border-top:0}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;font-size:18px;color:#1d1712;padding:4px 0;cursor:pointer;display:flex;justify-content:space-between;gap:12px}
+.faq-q span:last-child{color:#e85d4a;font-family:system-ui,sans-serif}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:#4a4238}
+.faq-a p{padding:8px 0 2px}
+.faq-item.open .faq-a{max-height:320px}
+.closing{background:#0e7c6b;color:#eafaf6;border-radius:18px;padding:30px 26px;text-align:center;margin-top:36px}
+.closing h2{color:#fff;margin-top:0}
+.closing p{color:#d6efe9}
+.closing a{color:#ffd9d2;word-break:break-all;font-family:system-ui,sans-serif;font-size:16px}
+footer{background:#1d1712;color:#cbbfae;padding:28px 22px;text-align:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.6}
+footer b{color:#fff}
+@media(max-width:680px){.related-grid{grid-template-columns:1fr}body{font-size:17px}article{padding-top:26px}}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="masthead-inner"><div class="brand">MilkyWay<b>Cheats</b></div><h3>ARC Raiders &middot; PC</h3></div></header>
+<div class="topics" aria-label="Topics"><span>Extraction</span><span>Visibility</span><span>Loot</span><span>Radar</span><span>Aiming</span></div>
+
+<article>
+<span class="kicker">Run Diary &middot; Illustrative Walkthrough</span>
+<h1>ARC Raiders wallhack: A Run Diary From Drop to Extraction</h1><p>Start with <a href="https://milkyway-cheats.com/pages/arc-raiders-cheats/">ARC Raiders wallhack</a> and read the overview first.</p>
+<div class="byline"><span>By <b>MilkyWayCheats Guides</b></span><span>&middot;</span><span>Illustrative walkthrough — not a recorded run</span><span>&middot;</span><span>9 min read</span></div>
+
+<p class="lede">The run in this diary never happened in the way a match report happens. It is an invented walkthrough, written to show how one decision leads to the next in ARC Raiders: where to land, what to pick up, when to fight, and when to walk away with what you already have.</p>
+<p>Follow it minute by minute, and the pattern becomes clear. Visibility decides the route, loot decides the pace, and extraction decides whether any of it mattered. This walkthrough follows the ideas in the detailed guide, applied to a single imagined run from drop to exit.</p>
+
+<h2><span class="num">01.</span> Visibility at the Drop: Reading the Map Before You Land</h2>
+<p><span class="minute">Minute 0 &ndash; 3 &middot; The drop</span></p>
+<p>The run starts before your feet touch the ground. From above, the map is a set of choices: a cluster of buildings to the east, open ground to the south, a ridge line to the west that looks over both. The buildings promise loot. The ridge promises a view. The open ground promises nothing except a fast way to be seen.</p>
+<p>Visibility is the first thing to read, because it decides which of those choices is safe to make first. A landing spot next to solid cover — a wall, a wreck, a low ridge — gives you a moment to look around before anyone else can look at you. A landing spot in the open gives you speed and nothing else. In this diary, the landing is beside a low warehouse wall, close enough to cover to pause, far enough from the main loot buildings to avoid landing on top of another player.</p>
+<div class="diary"><p><strong>Diary note:</strong> pause at the wall and read the area before moving. Which windows face this side? Which direction is the nearest high ground? The answers are worth more in the first minute than the first container.</p></div>
+<p>That pause is the whole idea of visibility through cover in miniature. You are not yet fighting, looting, or extracting. You are learning which sightlines are open, which are blocked, and where you would be visible if you stood up and walked. Everything after this moment — the first building, the first loot, the first rotation — follows from what that pause tells you.</p>
+
+<h2><span class="num">02.</span> Player ESP: The First Building and Who Might Be Inside</h2>
+<p><span class="minute">Minute 3 &ndash; 8 &middot; First building</span></p>
+<p>The first building is small: two rooms, one door on the near side, a window on the far side, and a roofline that is just high enough to hide someone crouched behind it. From the outside, it looks empty. Empty is a guess, not a fact, and guesses are what get players caught in doorways.</p>
+<p>Player ESP, as the guide explains it, is about turning that guess into information: where people are, how far away they are, and which direction they are facing. In this walkthrough, the check before entering shows a player on the far side of the building, moving away from the door rather than toward it. That single piece of information changes the entry completely. Instead of pushing through the door and hoping the room is clear, the diary player waits, lets the other player move on, and enters through the near door once the far side is quiet.</p>
+<p>Inside, the lesson is the same in reverse. The room has one door and one window, and the window faces the street the other player just left by. Standing in the doorway to loot would put the player in the exact frame anyone watching that street expects. So the looting happens from behind the far wall, with the door in view and the window to one side — a position that can see both exits without standing in either of them.</p>
+
+<h2><span class="num">03.</span> Loot ESP: What the First Containers Are Worth</h2>
+<p><span class="minute">Minute 8 &ndash; 14 &middot; First loot</span></p>
+<p>The first building holds three containers: a shelf by the door, a crate in the far corner, and a small box on a table by the window. Without loot ESP, the natural order is the nearest first — shelf, crate, box — because nearest feels fastest. With loot information, the order changes. The crate in the far corner holds the item the run actually needs. The shelf holds a low-value item that would take the same time to check and a slot to carry. The box by the window is in the most exposed part of the room.</p>
+<p>So the diary player opens the crate first, skips the shelf, and leaves the box by the window alone. That is loot ESP doing its real job: not showing more containers, but sorting them. The run leaves the first building with one useful item, a half-empty backpack, and several minutes saved — minutes that would otherwise have been spent in a room with one door and a window facing a street.</p>
+<p>It is worth naming the habit here, because it repeats for the rest of the run. Loot is judged by three things at once: value, position, and time. Value is what the item is worth. Position is whether it sits on the route or off it. Time is how long it takes to reach it and get back to cover. An item that scores well on all three is worth a stop. An item that scores well on only one is usually worth leaving.</p>
+
+<h2><span class="num">04.</span> Radar: The Mid-Map Rotation and the Quiet Route</h2>
+<p><span class="minute">Minute 14 &ndash; 22 &middot; The rotation</span></p>
+<p>Between the first building and the second loot area there is a stretch of open ground, a ridge on the left, and a line of wrecks on the right. The direct route is straight across the open ground. The covered route follows the wrecks, takes longer, and arrives from a different angle. Which one is right depends on the area, not on habit.</p>
+<p>Radar is the tool for that choice. It does not name individual players the way player ESP does; it shows the shape of the area — where movement is concentrated, which direction looks busy, and which flank looks quiet. In this walkthrough, the radar view shows activity to the east, toward the main loot buildings, and very little to the west, along the wrecks. The diary player takes the longer western route, even though it costs time, because the time it costs is less than the risk the direct route carries.</p>
+<div class="pullquote">&ldquo;The quiet route is not the coward&rsquo;s route. It is the route that still has a run at the end of it.&rdquo;</div>
+<p>Halfway along the wrecks, the player pauses at the last wreck before the open stretch to the second area and checks again. The area is still quieter to the west. The pause costs less than a minute. The crossing that follows is short, covered on both sides by the time it starts, and ends behind a solid wall rather than in the middle of a room.</p>
+
+<h2><span class="num">05.</span> Aiming and Prediction: The Fight on the Ridge</h2>
+<p><span class="minute">Minute 22 &ndash; 27 &middot; The fight</span></p>
+<p>The fight in this diary happens on a ridge, and it happens because the other player is crossing the same open ground the diary player just avoided — in the opposite direction, and in the open. The diary player is behind a rock. The other player is moving left to right, downhill, at a distance where every step changes the angle.</p>
+<p>Aiming and prediction matter here in the most practical way possible. A moving target is not where they were a moment ago, and a target moving downhill and across your view is changing distance and direction at the same time. The walkthrough is built around visibility through cover, and the fight shows why that visibility and aiming belong together: seeing the target early gives you time to judge the shot, and tracking the target while they move decides whether the shot lands where you meant it to.</p>
+<p>The diary player takes one shot, and the other player breaks for the nearest rock. That is the moment the fight could become a chase — and the moment the diary player chooses not to chase. The other player is now behind cover, the diary player is carrying loot worth keeping, and the extraction point is closer than the next fight. The shot revealed a position. A second push would reveal it again, for a target that is now hidden. So the player lets the fight end, repositions behind the ridge, and moves on. Visibility helped start the fight on good terms. Judgement ended it before it could undo the run.</p>
+
+<p>For the full feature-by-feature explanation, see the <a href="https://milkyway-cheats.com/pages/arc-raiders-cheats/">detailed guide</a>.</p>
+<h2><span class="num">06.</span> Looting Decisions: Weight, Value and When to Stop</h2>
+<p><span class="minute">Minute 27 &ndash; 34 &middot; Second loot area</span></p>
+<p>The second loot area is richer than the first: more containers, better items, and more reasons to stay too long. This is where looting decisions stop being about single containers and start being about the backpack as a whole.</p>
+<p>By now the diary player is carrying the useful item from the first building and a second item from a container on the ridge route. The backpack is half full. The second area offers a third item that is valuable but heavy, and a fourth that is light but low in value. The choice is not which one to take — it is whether to take either. The heavy item would fill the backpack and slow the player down. The light item would add almost nothing and cost a minute in a building with two exits and a window facing the ridge where the fight just happened.</p>
+<div class="checklist"><h3>The diary player&rsquo;s looting checklist</h3><ul><li>Is this item worth more than what I am already carrying?</li><li>Is it on my route to extraction, or off it?</li><li>Can I reach it and get back to cover quickly?</li><li>Would losing the run now cost more than this item is worth?</li></ul></div>
+<p>The player takes the heavy item, leaves the light one, and stops. The backpack is now sensibly full — not stuffed, not empty — and the run has reached the point where the next container would add less than the risk of opening it. That is the looting decision in its simplest form: stop when the value of what is left is lower than the value of what you are already carrying.</p>
+
+<h2><span class="num">07.</span> Extraction Decisions: The Last Minutes and the Way Out</h2>
+<p><span class="minute">Minute 34 &ndash; 40 &middot; The exit</span></p>
+<p>Extraction is the part of the run the diary spends the most time planning and the least time doing. The exit point was chosen at the drop, before the first building. Two routes to it were noted during the rotation: the direct route across open ground, and the longer route that follows a wall and a line of rocks to the exit from the side.</p>
+<p>The final check happens at the last cover before the exit — a low wall with a view of the approach and nothing behind it. Radar shows the area around the exit as quiet. Player positions show no one close to the exit itself, and one player far to the east, moving away. The diary player takes the longer route anyway, because the longer route keeps cover until the last few steps, and the direct route would cross open ground in full view of the ridge.</p>
+<p>The last stretch is done in stages: wall to rock, rock to wreck, wreck to exit. Each stage is short, each one ends behind cover, and each one is checked before the next begins. The run ends at the extraction point with the loot from the first building, the heavy item from the second area, and nothing lost to a fight that did not need to happen or a container that did not need to be opened. That is what an extraction decision looks like when it works: not a dramatic escape, but a quiet walk out along a route that was planned before the looting started.</p>
+
+<h2><span class="num">08.</span> How to Read the Guide and Compare PC Software for ARC Raiders</h2>
+<p>Read the diary above as an example, not as a record. The guide it follows is written for Windows PC players, and the way to use it is the same as the way to use this walkthrough: start with the overview, then go feature by feature.</p>
+<p>When you compare PC software for ARC Raiders, use the same checklist for every option. First, feature coverage: does it cover player ESP, loot ESP, radar and aiming, or only one of them? Second, clarity: is what you see easy to read in a fight — distance, direction and category — or does it add clutter at the worst moment? Third, PC and game context: is the guide written with ARC Raiders extraction gameplay in mind, rather than as a generic description? Fourth, documentation: does the guide explain each feature clearly, with examples of how it is used, or does it only list feature names?</p>
+<p>Keep notes on those four points for each option you compare. A comparison made on the same four points is an honest one. A comparison made on slogans is not a comparison at all — and in an extraction game, where one bad decision can end a run, the quality of the information you trust matters as much as the information itself.</p>
+
+<h2>FAQ</h2>
+<div class="faq">
+<div class="faq-item"><button type="button" class="faq-q"><span>Is this run diary a real match?</span><span>+</span></button><div class="faq-a"><p>No. It is an illustrative walkthrough written to show how visibility, loot, radar, aiming and extraction decisions connect across a single run. The times, routes and choices are invented examples, not a record of a played match.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>What is player ESP in this diary?</span><span>+</span></button><div class="faq-a"><p>Player ESP is presented here as information about other players — position, distance and direction — used before entering a building or starting a fight, so the diary player can decide whether to wait, enter, or move on.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>How does loot ESP change the looting order?</span><span>+</span></button><div class="faq-a"><p>It changes the order from nearest-first to value-first. Containers are judged by value, position on the route, and the time they cost, and containers that score poorly on all three are skipped even if they are close.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>What does radar add that player ESP does not?</span><span>+</span></button><div class="faq-a"><p>Radar shows the shape of an area — where movement is concentrated and which direction looks busy or quiet. Player ESP shows individual players. Radar is best for choosing a route; player ESP is best once you have arrived.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>Why did the diary player not chase after the fight?</span><span>+</span></button><div class="faq-a"><p>Because the other player was behind cover, the diary player was carrying loot worth keeping, and the extraction point was closer than the next fight. Chasing would have traded a good run for a second fight with no clear advantage.</p></div></div>
+<div class="faq-item"><button type="button" class="faq-q"><span>Is this guide for PC players?</span><span>+</span></button><div class="faq-a"><p>Yes. It is written for English-speaking Windows PC players researching visibility, loot tracking, aiming features and software comparisons for ARC Raiders.</p></div></div>
+</div>
+
+<div class="tags" aria-label="Tags"><span>ARC Raiders</span><span>Extraction</span><span>Visibility</span><span>Loot</span><span>Radar</span><span>Aiming</span></div>
+
+<section class="closing">
+<h2>Read the Full Guide</h2>
+<p>For the complete feature-by-feature explanation — player and loot ESP, radar, aiming and prediction, and extraction-game context — read the guide on MilkyWayCheats.</p>
+<p><a href="https://milkyway-cheats.com/pages/arc-raiders-cheats/">https://milkyway-cheats.com/pages/arc-raiders-cheats/</a></p>
+</section>
+</article>
+
+<section class="related" aria-label="Related posts">
+<h2>Related Posts</h2>
+<div class="related-grid">
+<div class="rel-card"><span class="cat">Loot</span><h3>Loot ESP: Choosing What to Carry and What to Leave</h3><p>Value, position and time — the three questions behind every pickup.</p></div>
+<div class="rel-card"><span class="cat">Movement</span><h3>Radar and Rotations in Extraction Games</h3><p>How a top-down view of an area changes the route you take.</p></div>
+<div class="rel-card"><span class="cat">Aiming</span><h3>Aiming and Prediction: Tracking Moving Targets</h3><p>Distance, direction and the short window when a target appears.</p></div>
+</div>
+</section>
+
+<footer><b>MilkyWayCheats</b> &middot; Visibility, loot and extraction in ARC Raiders<br>An illustrative walkthrough for PC players. Read the full guide on MilkyWayCheats.</footer>
+<script>
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.closest('.faq-item');var open=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');i.querySelector('.faq-q span:last-child').textContent='+';});if(!open){item.classList.add('open');btn.querySelector('span:last-child').textContent='−';}});});
+</script>
+</body>
+</html>
